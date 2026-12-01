@@ -20,11 +20,6 @@ bash build.sh /path/to/leonida-guide
 
 The app is written to `out/LeonidaGuide.apk`.
 
-### Signing key
-Android installs an update only if it is signed with the same key as the installed app. Put your own
-`leonida.keystore` and `password.txt` in `signing/` before building. If that folder is empty, the build
-creates a new key. **Never commit the signing folder.**
-
 ## Credits
 - Map tiles and landmarks: [gtadb.org](https://map.gtadb.org) and contributors,
   [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Tiles are re-compressed for the app.
